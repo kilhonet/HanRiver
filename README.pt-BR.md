@@ -300,7 +300,7 @@ O Rio Han é **freeware**. Você pode baixar e usar o app gratuitamente.
 
 - Google Play: <https://play.google.com/store/apps/details?id=net.kilho.Gazua>
 - App Store: <https://apps.apple.com/app/id6478441625>
-- Site: <https://kilho.net>
+- Site: <https://kilho.net/archives/notice/2526>
 - Fórum: <https://kilho.top/forum/qna>
 - X (Twitter): <https://www.twitter.com/kilhonet>
 

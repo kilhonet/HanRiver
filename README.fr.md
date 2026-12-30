@@ -300,7 +300,7 @@ Fleuve Han est un **freeware**. Vous pouvez le télécharger et l'utiliser gratu
 
 - Google Play : <https://play.google.com/store/apps/details?id=net.kilho.Gazua>
 - App Store : <https://apps.apple.com/app/id6478441625>
-- Site web : <https://kilho.net>
+- Site web : <https://kilho.net/archives/notice/2526>
 - Forum : <https://kilho.top/forum/qna>
 - X (Twitter) : <https://www.twitter.com/kilhonet>
 

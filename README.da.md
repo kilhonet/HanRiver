@@ -300,7 +300,7 @@ Appen Han-floden er **freeware**. Du kan downloade og bruge den uden at betale.
 
 - Google Play: <https://play.google.com/store/apps/details?id=net.kilho.Gazua>
 - App Store: <https://apps.apple.com/app/id6478441625>
-- Websted: <https://kilho.net>
+- Websted: <https://kilho.net/archives/notice/2526>
 - Forum: <https://kilho.top/forum/qna>
 - X (Twitter): <https://www.twitter.com/kilhonet>
 

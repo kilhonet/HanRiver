@@ -300,7 +300,7 @@ Appen Han-elva er **freeware**. Du kan laste den ned og bruke den uten å betale
 
 - Google Play: <https://play.google.com/store/apps/details?id=net.kilho.Gazua>
 - App Store: <https://apps.apple.com/app/id6478441625>
-- Nettsted: <https://kilho.net>
+- Nettsted: <https://kilho.net/archives/notice/2526>
 - Forum: <https://kilho.top/forum/qna>
 - X (Twitter): <https://www.twitter.com/kilhonet>
 

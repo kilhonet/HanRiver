@@ -300,7 +300,7 @@ Fiume Han è **freeware**. Puoi scaricare l'app e usarla gratuitamente.
 
 - Google Play: <https://play.google.com/store/apps/details?id=net.kilho.Gazua>
 - App Store: <https://apps.apple.com/app/id6478441625>
-- Sito web: <https://kilho.net>
+- Sito web: <https://kilho.net/archives/notice/2526>
 - Forum: <https://kilho.top/forum/qna>
 - X (Twitter): <https://www.twitter.com/kilhonet>
 

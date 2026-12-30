@@ -300,7 +300,7 @@
 
 - Google Play: <https://play.google.com/store/apps/details?id=net.kilho.Gazua>
 - App Store: <https://apps.apple.com/app/id6478441625>
-- ウェブサイト: <https://kilho.net>
+- ウェブサイト: <https://kilho.net/archives/notice/2526>
 - フォーラム: <https://kilho.top/forum/qna>
 - X (Twitter): <https://www.twitter.com/kilhonet>
 
